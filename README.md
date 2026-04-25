@@ -1,16 +1,16 @@
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=1000&color=7AA2F7&width=600&lines=hi%2C+I'm+David;currently%3A+breaking+things+to+understand+them;currently%3A+going+deeper+into+the+stack;currently%3A+following+the+rabbit+hole+downward)](https://git.io/typing-svg)
+
 ## Hi there 👋
+I'm a computer engineer focused on systems programming and security.
 
-<!--
-**sollertiae/sollertiae** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Projects**
+- [corvus](https://github.com/sollertiae/corvus-shell) — Unix shell in C++
+- [muninn](https://github.com/sollertiae/muninn) — secrets manager with AES-256-GCM and protected memory
 
-Here are some ideas to get you started:
+**Interests**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Systems programming · Security research · Linux internals
+
+**Stack**
+
+[![](https://skillicons.dev/icons?i=c,cpp,python,bash,linux,vscode,git,github)](https://skillicons.dev)
