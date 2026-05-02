@@ -13,4 +13,4 @@ Systems programming · Security research · Linux internals
 
 **Stack**
 
-[![](https://skillicons.dev/icons?i=c,cpp,python,bash,linux,vscode,git,github)](https://skillicons.dev)
+[![](https://skillicons.dev/icons?i=c,cpp,python,bash,linux,emacs,vscode,git,github)](https://skillicons.dev)
