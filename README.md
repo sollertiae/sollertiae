@@ -4,8 +4,9 @@
 I'm a computer engineer focused on systems programming and security.
 
 **Projects**
-- [corvus](https://github.com/sollertiae/corvus-shell) — Unix shell in C++
-- [muninn](https://github.com/sollertiae/muninn) — secrets manager with AES-256-GCM and protected memory
+- [corvus](https://github.com/sollertiae/corvus-shell) — Unix shell in C++ with fork/exec, N-command pipelines, i/o redirection, signal handling
+- [muninn](https://github.com/sollertiae/muninn) — Secrets manager with AES-256-GCM, Argon2id key derivation, mlock protected memory, ptrace hardening
+- [huginn](https://github.com/sollertiae/huginn) — Linux kernel logger with char device + procfs interface, ring buffer, pid/uid/timestamp stored
 
 **Interests**
 
